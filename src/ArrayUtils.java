@@ -1,11 +1,11 @@
 public class ArrayUtils {
 
-    public int[] mergeSort(int[] array){
+    public static int[] mergeSort(int[] array){
         mergeSortImpl(array, 0, array.length-1);
         return array;
     }
 
-    private void mergeSortImpl(int[] arr, int left, int right) {
+    private static void mergeSortImpl(int[] arr, int left, int right) {
         if (left < right) {
             int mid = (left + right) / 2;
 
@@ -17,7 +17,7 @@ public class ArrayUtils {
         }
     }
 
-    private void merge(int[] arr, int left, int mid, int right) {
+    private static void merge(int[] arr, int left, int mid, int right) {
 
         int n1 = mid - left + 1;
         int n2 = right - mid;
@@ -42,7 +42,7 @@ public class ArrayUtils {
         while (j < n2) arr[k++] = R[j++];
     }
 
-    public int binarySearch(int[] array, int target){
+    public static int binarySearch(int[] array, int target){
         int  low = 0;
         int high = array.length - 1;
         while (low <= high){
